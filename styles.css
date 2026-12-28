@@ -451,10 +451,11 @@
 /
 
 
-/* AZNOVA CARE - HIGH CONTRAST FOOTER */
+
+/* AZNOVA CARE - DARK FOOTER */
 .az-footer {
-  background: #ffffff;
-  color: #172b3a;
+  background: #102b35;
+  color: #ffffff;
   padding: 55px 7% 20px;
   border-top: 3px solid #087b68;
 }
@@ -482,14 +483,14 @@
 .az-footer-brand p {
   font-size: 17px;
   font-weight: 700;
-  color: #075e50;
+  color: #ffffff;
   margin: 5px 0 8px;
 }
 
 .az-footer-brand span {
   display: block;
   font-size: 13px;
-  color: #465563;
+  color: #ffffff;
   line-height: 1.7;
 }
 
@@ -503,7 +504,7 @@
 .az-footer-column h3 {
   font-size: 17px;
   line-height: 24px;
-  color: #075e50;
+  color: #ffffff;
   margin: 0 0 8px;
   font-weight: 800;
 }
@@ -512,7 +513,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #263746;
+  color: #ffffff;
   text-decoration: none;
   font-size: 14px;
   line-height: 1.5;
@@ -521,7 +522,7 @@
 }
 
 .az-footer-column a:hover {
-  color: #00856b;
+  color: #55d6b5;
   transform: translateX(4px);
 }
 
@@ -532,7 +533,7 @@
 }
 
 .az-footer-bottom {
-  border-top: 1px solid #d8e0e5;
+  border-top: 1px solid #45616a;
   padding-top: 20px;
   display: flex;
   justify-content: space-between;
@@ -542,7 +543,7 @@
 
 .az-footer-bottom p {
   font-size: 12px;
-  color: #465563;
+  color: #ffffff;
   line-height: 1.7;
   margin: 0;
 }
@@ -550,7 +551,7 @@
 .az-footer-bottom p:first-child {
   white-space: nowrap;
   font-weight: 700;
-  color: #172b3a;
+  color: #ffffff;
 }
 
 @media (max-width: 800px) {
