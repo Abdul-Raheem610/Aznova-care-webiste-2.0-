@@ -160,3 +160,142 @@
   }
 }
 
+
+/* AZNOVA CARE - STYLISH THREE STEP PROCESS */
+
+.how {
+  background: #f0f7f3;
+  padding: 90px max(8vw, 28px);
+}
+
+.how-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.how-heading {
+  max-width: 850px;
+  margin-bottom: 45px;
+}
+
+.how-heading h2 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  margin: 15px 0;
+}
+
+.how-heading h2 em {
+  color: var(--sage);
+  font-style: normal;
+}
+
+.how-heading > p {
+  font-size: 1.05rem;
+  max-width: 600px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 0;
+}
+
+.step-card {
+  position: relative;
+  background: #fff;
+  padding: 30px;
+  min-height: 310px;
+  border: 1px solid #e1ebe5;
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(20, 68, 52, .05);
+  transition: transform .25s ease,
+              box-shadow .25s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 17px 38px rgba(20, 68, 52, .11);
+}
+
+.step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.step-number {
+  font-family: Manrope, sans-serif;
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: var(--sage);
+  line-height: 1;
+}
+
+.step-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e9f4ef;
+  color: var(--teal);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.step-card h3 {
+  font-size: 1.3rem;
+  margin: 0 0 13px;
+}
+
+.step-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.step-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 30px;
+  right: 30px;
+  padding: 17px 0;
+  border-top: 1px solid #e7eee9;
+  color: var(--teal);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+  .how {
+    padding: 65px 22px;
+  }
+
+  .how-heading {
+    margin-bottom: 30px;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .step-card {
+    min-height: 275px;
+    padding: 25px;
+  }
+
+  .step-top {
+    margin-bottom: 27px;
+  }
+
+  .step-bottom {
+    left: 25px;
+    right: 25px;
+  }
+}
