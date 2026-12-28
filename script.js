@@ -51,3 +51,5 @@ document.querySelector('#enquiry')?.addEventListener('submit', event => {
     'noopener,noreferrer'
   );
 });
+
+document.getElementById("year").textContent = new Date().getFullYear();
