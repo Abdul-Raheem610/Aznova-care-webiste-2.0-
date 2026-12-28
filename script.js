@@ -1,4 +1,3 @@
-
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#nav');
 
@@ -14,11 +13,14 @@ nav?.querySelectorAll('a').forEach(link =>
   })
 );
 
+// Automatic footer year
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
 
+// WhatsApp number
 const WHATSAPP_NUMBER = '923076159518';
 
+// Consultation enquiry form
 document.querySelector('#enquiry')?.addEventListener('submit', event => {
   event.preventDefault();
 
@@ -35,14 +37,30 @@ document.querySelector('#enquiry')?.addEventListener('submit', event => {
     return;
   }
 
+  // Organized WhatsApp message
   const message = [
-    'Aznova Care consultation enquiry',
-    `Name: ${data.get('name')}`,
-    `Phone: ${data.get('phone')}`,
-    `Services of interest: ${selectedServices.join(', ')}`,
-    `Preferred psychologist: ${data.get('psychologist')}`,
-    `Message: ${data.get('message') || 'Not provided'}`,
-    'Client Terms & Policies: Accepted'
+    '*AZNOVA CARE*',
+    '*CONSULTATION ENQUIRY*',
+    '━━━━━━━━━━━━━━━━━━',
+    '',
+    '*1. CLIENT INFORMATION*',
+    `👤 Name: ${data.get('name')}`,
+    `📞 Phone: ${data.get('phone')}`,
+    '',
+    '*2. SERVICES OF INTEREST*',
+    ...selectedServices.map(service => `• ${service}`),
+    '',
+    '*3. PREFERRED PSYCHOLOGIST*',
+    `👩‍⚕️ ${data.get('psychologist')}`,
+    '',
+    '*4. CLIENT MESSAGE*',
+    `💬 ${data.get('message') || 'Not provided'}`,
+    '',
+    '*5. TERMS & POLICIES*',
+    '✅ Client Terms & Policies: Accepted',
+    '',
+    '━━━━━━━━━━━━━━━━━━',
+    '*Thank you for contacting Aznova Care.*'
   ].join('\n');
 
   window.open(
@@ -51,5 +69,3 @@ document.querySelector('#enquiry')?.addEventListener('submit', event => {
     'noopener,noreferrer'
   );
 });
-
-document.getElementById("year").textContent = new Date().getFullYear();
