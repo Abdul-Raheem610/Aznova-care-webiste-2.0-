@@ -473,7 +473,17 @@
   font-size: 16px;
 }
 
+.top-bar {
+    background: #071b25;
+    padding: 10px 5%;
+    text-align: right;
+}
 
+.top-bar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+}
 /* AZNOVA CARE - DARK FOOTER */
 .az-footer {
   background: #102b35;
