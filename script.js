@@ -60,7 +60,7 @@ document.querySelector('#enquiry')?.addEventListener('submit', event => {
     '✅ Client Terms & Policies: Accepted',
     '',
     '━━━━━━━━━━━━━━━━━━',
-    '*Thank you for contacting Aznova Care.*'
+    '*Thank you.*'
   ].join('\n');
 
   window.open(
