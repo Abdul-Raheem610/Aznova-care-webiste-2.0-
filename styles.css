@@ -473,6 +473,58 @@
   font-size: 16px;
 }
 
+/* Services Checkbox Formatting Fix */
+
+.choice-group {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 18px;
+  margin: 20px 0;
+}
+
+.choice-group .field-hint {
+  margin: 8px 0 16px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #64756f;
+}
+
+.choice-group .check-option {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  width: 100%;
+  margin: 0;
+  padding: 11px 0;
+  cursor: pointer;
+  box-sizing: border-box;
+  line-height: 1.5;
+}
+
+.choice-group .check-option input[type="checkbox"] {
+  display: inline-block;
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  padding: 0;
+  accent-color: #087c68;
+  cursor: pointer;
+}
+
+.choice-group .check-option span {
+  display: inline-block;
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #263f39;
+  font-weight: 500;
+}
+
 /* AZNOVA CARE - DARK FOOTER */
 .az-footer {
   background: #102b35;
