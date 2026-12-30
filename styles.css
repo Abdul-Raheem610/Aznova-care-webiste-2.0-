@@ -514,12 +514,23 @@
     font-weight: 600 !important;
 }
 
-/* Hover effect */
+/* Premium Consultation Cards Hover Effect */
+
+.person-info .consultation-fee,
+.person-info .availability {
+    transition: 
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+}
 
 .person-info .consultation-fee:hover,
 .person-info .availability:hover {
-    border-color: #a9c9b5 !important;
-    transition: border-color 0.2s ease;
+    transform: translateY(-5px);
+    background-color: #eaf3ed !important;
+    border-color: #8fb8a0 !important;
+    box-shadow: 0 8px 20px rgba(7, 94, 85, 0.12);
 }
 
 /* AZNOVA CARE - DARK FOOTER */
