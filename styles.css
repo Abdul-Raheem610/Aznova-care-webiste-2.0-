@@ -451,11 +451,13 @@
 /
 
 
+
 .consultation-fee,
 .availability {
     margin-top: 15px;
-    padding: 12px 15px;
+    padding: 14px 16px;
     background: #f0f5f1;
+    border: 1px solid #dce9df;
     border-radius: 10px;
     text-align: left;
 }
@@ -472,6 +474,7 @@
     margin: 5px 0;
     font-size: 13px;
     color: #444;
+    line-height: 1.6;
 }
 
 /* AZNOVA CARE - DARK FOOTER */
