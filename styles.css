@@ -473,6 +473,26 @@
   font-size: 16px;
 }
 
+.availability {
+    margin-top: 15px;
+    padding: 12px 15px;
+    background: #f0f5f1;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.availability h4 {
+    color: #075e55;
+    margin: 0 0 8px;
+    font-size: 15px;
+}
+
+.availability p {
+    margin: 5px 0;
+    font-size: 13px;
+    color: #444;
+}
+
 /* AZNOVA CARE - DARK FOOTER */
 .az-footer {
   background: #102b35;
