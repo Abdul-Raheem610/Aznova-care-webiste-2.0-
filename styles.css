@@ -450,29 +450,8 @@
 
 /
 
-.consultation-fee {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  margin: 15px 0;
-  padding: 12px 15px;
-  background: #edf7f3;
-  border: 1px solid #cce8dc;
-  border-radius: 10px;
-}
 
-.consultation-fee span {
-  color: #42645a;
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.consultation-fee strong {
-  color: #075e55;
-  font-size: 16px;
-}
-
+.consultation-fee,
 .availability {
     margin-top: 15px;
     padding: 12px 15px;
@@ -481,12 +460,14 @@
     text-align: left;
 }
 
+.consultation-fee h4,
 .availability h4 {
     color: #075e55;
     margin: 0 0 8px;
     font-size: 15px;
 }
 
+.consultation-fee p,
 .availability p {
     margin: 5px 0;
     font-size: 13px;
