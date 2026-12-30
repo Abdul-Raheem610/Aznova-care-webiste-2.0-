@@ -448,51 +448,78 @@
 }
 
 
-/
 
-
-
-/* Consultation Fee & Hours Cards */
+/* =================================
+   CONSULTATION FEE & HOURS BOXES
+================================= */
 
 .person-info .consultation-fee,
 .person-info .availability {
     display: block !important;
-    width: 100%;
-    box-sizing: border-box;
-    background: #f0f5f1 !important;
-    border: 1px solid #d5e4d9 !important;
-    border-radius: 12px;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+
+    background-color: #f0f5f1 !important;
+    border: 1px solid #d8e5dc !important;
+    border-radius: 12px !important;
+
     padding: 16px 18px !important;
-    margin-top: 18px !important;
-    margin-bottom: 0 !important;
-    text-align: left;
+    margin: 20px 0 0 !important;
+
+    text-align: left !important;
+    box-shadow: 0 2px 6px rgba(7, 94, 85, 0.04);
 }
+
+/* Box headings */
 
 .person-info .consultation-fee h4,
 .person-info .availability h4 {
+    display: block !important;
+    color: #075e55 !important;
+
+    font-size: 16px !important;
+    font-weight: 600 !important;
+
     margin: 0 0 10px !important;
     padding: 0 !important;
-    color: #075e55 !important;
-    font-size: 16px !important;
-    font-weight: 600;
 }
+
+/* Box content */
 
 .person-info .consultation-fee p,
 .person-info .availability p {
-    margin: 6px 0 0 !important;
-    padding: 0 !important;
-    color: #444 !important;
+    display: block !important;
+
+    color: #4b5551 !important;
     font-size: 14px !important;
-    line-height: 1.6;
+    line-height: 1.7 !important;
+
+    margin: 5px 0 0 !important;
+    padding: 0 !important;
 }
+
+/* Fee amount */
 
 .person-info .consultation-fee p strong {
-    color: #075e55;
-    font-size: 16px;
+    color: #075e55 !important;
+    font-size: 17px !important;
+    font-weight: 700 !important;
 }
 
+/* Days and timing labels */
+
 .person-info .availability p strong {
-    color: #333;
+    color: #263b35 !important;
+    font-weight: 600 !important;
+}
+
+/* Hover effect */
+
+.person-info .consultation-fee:hover,
+.person-info .availability:hover {
+    border-color: #a9c9b5 !important;
+    transition: border-color 0.2s ease;
 }
 
 /* AZNOVA CARE - DARK FOOTER */
