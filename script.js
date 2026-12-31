@@ -18,7 +18,7 @@ const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
 
 // WhatsApp number
-const WHATSAPP_NUMBER = '923486103105';
+const WHATSAPP_NUMBER = '923076159518';
 
 // Consultation enquiry form
 document.querySelector('#enquiry')?.addEventListener('submit', event => {
